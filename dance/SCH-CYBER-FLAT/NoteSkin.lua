@@ -68,7 +68,8 @@ function skin.Load()
 	local reverse = IsReverse()
 	local actor
 	if part == "Head" then
-		actor = Freeze.Head(lane, state, NOTESKIN:GetPath("Left", kind .. " Head"))
+		actor = Freeze.Head(lane, state, NOTESKIN:GetPath("Left", kind .. " Head"),
+			NOTESKIN:GetPath("_left", string.lower(kind) .. " arrows"))
 	elseif part then
 		-- Freeze bodies and tails. With reverse scroll the game flips them upside down and
 		-- swaps the Up and Down art, so that the pattern still points the right way.
